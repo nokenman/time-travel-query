@@ -1,0 +1,45 @@
+############################
+# Python
+############################
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+############################
+# Virtual Environment
+############################
+venv-tt/
+.venv/
+
+############################
+# Spark / Delta Lake
+############################
+_delta_log/
+*.crc
+part-*
+*.snappy.parquet
+*.parquet
+
+############################
+# Iceberg
+############################
+warehouse/
+spark-warehouse/
+metadata/
+data/
+
+############################
+# ML / Big Data Output
+############################
+checkpoints/
+output/
+logs/
+
+############################
+# OS / IDE
+############################
+.DS_Store
+.vscode/
+.idea/
